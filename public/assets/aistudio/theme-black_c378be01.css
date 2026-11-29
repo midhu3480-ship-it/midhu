@@ -1,0 +1,495 @@
+:root {
+  color-scheme: dark;
+  background: #000;
+}
+
+.st-inline-deliverable {
+  margin-top: 14px;
+  padding: 14px;
+  border: 1px solid #3a3a3a;
+  border-radius: 14px;
+  background: #111;
+}
+
+.st-inline-deliverable .st-label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+[data-yara-theme="light"] .st-inline-deliverable {
+  border-color: #d5d5d5;
+  background: #f7f7f7;
+}
+
+.st-add-deliverable-btn {
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 400;
+}
+
+.st-delete-brand-btn {
+  font-size: 15px;
+  filter: grayscale(1);
+}
+
+.st-deliverable-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.st-chip-delete {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: currentColor;
+  background: rgba(0, 0, 0, 0.12);
+  font-size: 16px;
+  line-height: 17px;
+  cursor: pointer;
+}
+
+.st-chip-delete:hover {
+  color: #fff;
+  background: #b91c1c;
+}
+
+/* Light warning cards must keep dark, readable text in the black theme. */
+html:not([data-yara-theme="light"]) .st-taskrow.is-overdue,
+html:not([data-yara-theme="light"]) .st-taskrow.is-overdue *,
+html:not([data-yara-theme="light"]) .st-dcard.is-overdue,
+html:not([data-yara-theme="light"]) .st-dcard.is-overdue * {
+  color: #18181b !important;
+}
+
+html:not([data-yara-theme="light"]) .st-taskrow.is-overdue .st-overdue-tag,
+html:not([data-yara-theme="light"]) .st-dcard.is-overdue .st-overdue-tag {
+  color: #c2410c !important;
+}
+
+html:not([data-yara-theme="light"]) .st-taskrow.is-overdue .st-statusselect,
+html:not([data-yara-theme="light"]) .st-taskrow.is-overdue .st-statusselect option,
+html:not([data-yara-theme="light"]) .st-dcard.is-overdue .st-statusselect,
+html:not([data-yara-theme="light"]) .st-dcard.is-overdue .st-statusselect option {
+  color: #ffffff !important;
+  background: #050505 !important;
+}
+
+html,
+body,
+#root {
+  background: #000 !important;
+  color: #fff !important;
+}
+
+.st-root {
+  --paper: #000 !important;
+  --paper-soft: #050505 !important;
+  --surface: #0d0d0d !important;
+  --ink: #fff !important;
+  --ink-soft: #aaa !important;
+  --line: #303030 !important;
+  --accent: #fff !important;
+  --accent-dark: #d8d8d8 !important;
+  --accent-soft: #1c1c1c !important;
+  background: #000 !important;
+  color: #fff !important;
+}
+
+.st-header,
+.st-loginbox {
+  background: #050505 !important;
+  border: 1px solid #2f2f2f !important;
+  box-shadow: 0 24px 70px rgba(255, 255, 255, 0.06) !important;
+}
+
+.st-logo-img {
+  filter: grayscale(1) contrast(1.2);
+}
+
+.st-card,
+.st-kpi,
+.st-brandcard,
+.st-designercard,
+.st-kanban-col,
+.st-dcard,
+.st-banner-info,
+.st-designerbar {
+  background: #0d0d0d !important;
+  border-color: #303030 !important;
+  color: #fff !important;
+}
+
+.st-input,
+.st-select,
+.st-statusselect,
+select,
+input {
+  background: #050505 !important;
+  color: #fff !important;
+  border-color: #383838 !important;
+}
+
+.st-input:focus,
+.st-select:focus,
+.st-statusselect:focus {
+  border-color: #fff !important;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.12) !important;
+}
+
+.st-btn {
+  background: #111 !important;
+  border-color: #3a3a3a !important;
+  color: #fff !important;
+}
+
+.st-btn:hover,
+.st-btn-primary {
+  background: #fff !important;
+  border-color: #fff !important;
+  color: #000 !important;
+}
+
+.st-tab-indicator,
+.st-roletoggle-pill {
+  background: #fff !important;
+}
+
+.st-tab.is-active {
+  color: #000 !important;
+}
+
+.st-tab-label {
+  position: relative;
+  z-index: 2;
+  color: inherit !important;
+}
+
+.st-tab.is-active .st-tab-label {
+  color: #000 !important;
+}
+
+.st-settings-icon {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  width: 16px;
+  height: 16px;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.st-tab.is-active,
+.st-roletoggle-btn.is-active {
+  color: #000 !important;
+}
+
+.st-banner {
+  background: #141414 !important;
+  border-color: #383838 !important;
+  color: #d7d7d7 !important;
+}
+
+.st-banner-info {
+  display: none !important;
+}
+
+.st-overdue-tag {
+  background: #fff !important;
+  color: #000 !important;
+  border-color: #fff !important;
+}
+
+.st-kpirow {
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)) !important;
+}
+
+.st-kanban {
+  grid-template-columns: repeat(4, minmax(240px, 1fr)) !important;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.st-worktimeline {
+  border-top: 1px solid #303030;
+  border-bottom: 1px solid #303030;
+  margin: 10px 0;
+  padding: 9px 0;
+}
+
+.st-workevent {
+  color: #aaa;
+  font-size: 10.5px;
+  line-height: 1.55;
+}
+
+.st-workevent strong {
+  color: #fff;
+}
+
+.st-export-toast {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 9999;
+  max-width: 380px;
+  padding: 14px 18px;
+  border: 1px solid #fff;
+  border-radius: 12px;
+  background: #fff;
+  color: #000;
+  font: 600 13px/1.4 Inter, Arial, sans-serif;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55);
+}
+
+.st-loginbrand .st-logo-img {
+  width: min(330px, 78vw) !important;
+  height: auto !important;
+  max-height: 78px;
+}
+
+.st-header .st-logo-img {
+  width: 116px !important;
+  height: auto !important;
+  max-height: 28px;
+}
+
+.st-forgotbtn {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  border: 0;
+  background: transparent;
+  color: #bdbdbd;
+  cursor: pointer;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+.st-recoverybox {
+  margin-top: 12px;
+  padding: 14px;
+  border: 1px solid #383838;
+  border-radius: 12px;
+  background: #090909;
+  text-align: left;
+}
+
+.st-recoverybox .st-btn {
+  width: 100%;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+html[data-yara-theme="light"] .st-recoverybox {
+  background: #f7f7f7;
+  border-color: #ccc;
+}
+
+.st-themechoices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.st-themechoices .is-selected {
+  background: #fff !important;
+  color: #000 !important;
+  border-color: #fff !important;
+}
+
+.st-settings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.st-settings-note {
+  margin: 8px 0 14px;
+}
+
+.st-settings-user {
+  margin-bottom: 12px;
+  color: #bdbdbd;
+  font-size: 13px;
+}
+
+.st-settings-message {
+  padding: 13px 16px;
+  border: 1px solid #555;
+  border-radius: 12px;
+  background: #111;
+  color: #fff;
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .st-settings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+html[data-yara-theme="light"] {
+  color-scheme: light;
+  background: #f4f4f4 !important;
+}
+
+html[data-yara-theme="light"] body,
+html[data-yara-theme="light"] #root,
+html[data-yara-theme="light"] .st-root {
+  background: #f4f4f4 !important;
+  color: #111 !important;
+}
+
+html[data-yara-theme="light"] .st-root {
+  --paper: #fff !important;
+  --paper-soft: #f4f4f4 !important;
+  --surface: #fff !important;
+  --ink: #111 !important;
+  --ink-soft: #666 !important;
+  --line: #d8d8d8 !important;
+  --accent: #111 !important;
+  --accent-dark: #000 !important;
+  --accent-soft: #e7e7e7 !important;
+}
+
+html[data-yara-theme="light"] .st-card,
+html[data-yara-theme="light"] .st-kpi,
+html[data-yara-theme="light"] .st-brandcard,
+html[data-yara-theme="light"] .st-designercard,
+html[data-yara-theme="light"] .st-kanban-col,
+html[data-yara-theme="light"] .st-dcard,
+html[data-yara-theme="light"] .st-designerbar,
+html[data-yara-theme="light"] .st-loginbox {
+  background: #fff !important;
+  border-color: #d8d8d8 !important;
+  color: #111 !important;
+}
+
+html[data-yara-theme="light"] .st-input,
+html[data-yara-theme="light"] .st-select,
+html[data-yara-theme="light"] .st-statusselect,
+html[data-yara-theme="light"] select,
+html[data-yara-theme="light"] input {
+  background: #fff !important;
+  border-color: #c9c9c9 !important;
+  color: #111 !important;
+}
+
+html[data-yara-theme="light"] .st-btn {
+  background: #fff !important;
+  border-color: #bbb !important;
+  color: #111 !important;
+}
+
+html[data-yara-theme="light"] .st-btn:hover,
+html[data-yara-theme="light"] .st-btn-primary,
+html[data-yara-theme="light"] .st-themechoices .is-selected {
+  background: #111 !important;
+  border-color: #111 !important;
+  color: #fff !important;
+}
+
+html[data-yara-theme="light"] .st-tab-indicator {
+  background: #111 !important;
+}
+
+html[data-yara-theme="light"] .st-tab.is-active {
+  color: #fff !important;
+}
+
+html[data-yara-theme="light"] .st-tab.is-active .st-tab-label {
+  color: #fff !important;
+}
+
+html[data-yara-theme="light"] .st-muted,
+html[data-yara-theme="light"] .st-settings-user,
+html[data-yara-theme="light"] .st-workevent {
+  color: #666 !important;
+}
+
+html[data-yara-theme="light"] .st-settings-message {
+  background: #fff;
+  border-color: #bbb;
+  color: #111;
+}
+
+.recharts-cartesian-grid line {
+  stroke: #292929 !important;
+}
+
+.recharts-text,
+.recharts-legend-item-text {
+  fill: #aaa !important;
+  color: #aaa !important;
+}
+
+.recharts-default-tooltip {
+  background: #0d0d0d !important;
+  border-color: #3a3a3a !important;
+  color: #fff !important;
+}
+
+.st-reporttable th,
+.st-reporttable td {
+  border-color: #303030 !important;
+}
+
+@media (max-width: 900px) {
+  .st-kanban {
+    grid-template-columns: repeat(4, minmax(270px, 80vw)) !important;
+  }
+}
+
+@media print {
+  html,
+  body,
+  #root,
+  .st-root,
+  .st-print-report {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  .st-print-report {
+    display: block !important;
+    font-size: 8px !important;
+  }
+
+  .st-print-report h1,
+  .st-print-report h2,
+  .st-print-report h3 {
+    color: #000 !important;
+    break-after: avoid;
+  }
+
+  .st-print-table-wrap {
+    width: 100%;
+    overflow: visible;
+    margin-bottom: 18px;
+  }
+
+  .st-print-report table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+  }
+
+  .st-print-report th,
+  .st-print-report td {
+    color: #000 !important;
+    border: 1px solid #777 !important;
+    padding: 3px !important;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+
+  .st-print-report tr {
+    break-inside: avoid;
+  }
+}

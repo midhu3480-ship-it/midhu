@@ -1,0 +1,6 @@
+{
+  "name": "YARA OFFICIAL — Studio Tracker",
+  "description": "Mobile-responsive YARA studio project management for brands, designers, deliverables, monthly PDF/print reports, and YARA AI real-time voice assistance.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
